@@ -271,6 +271,10 @@ const JOBS = {
   weighWhiteSeal: ['ชั่งของห้องขาว/ซีล', 'အဖြူခန်းချိန် / ဆီးလ်', 'White Room Weighing / Sealing'],
   weighRed: ['ชั่งของฝั่งแดง', 'အနီဘက် ပစ္စည်းချိန်', 'Red Side Weighing'],
   preg: ['ตั้งครรภ์', 'ကိုယ်ဝန်ဆောင် (အလုပ်ပေါ့)', 'Pregnant (Light Duty)'],
+  recvSwap: ['สลับรับหมู', 'ဝက်လက်ခံ (အလှည့်ကျ)', 'Pig Receiving (Rotating)'],
+  packWhite: ['บรรจุเครื่องในขาว', 'ကလီစာဖြူ ထုပ်ပိုး', 'White Offal Packing'],
+  offalHelp: ['ช่วยเครื่องในชุด เคลียร์ของในอ่าง', 'ကလီစာအစုံ အကူ / ပုံးထဲက ပစ္စည်းရှင်း', 'Offal Set Helper / Tub Clearing'],
+  unassigned: ['ยังไม่กำหนดจุดงาน', 'တာဝန် မသတ်မှတ်ရသေး', 'Not yet assigned'],
 };
 const LI = { th: 0, mm: 1, en: 2 };
 const jobName = (k, l) => (JOBS[k] ? JOBS[k][LI[l]] : k);
